@@ -1,1 +1,3 @@
 printf 'venv/\n.venv/\nresults/\n__pycache__/\n*.pyc\nselenium-screenshot-*.png\n' > .gitignore
+printf 'robotframework>=7,<8\nrobotframework-seleniumlibrary>=6.6,<7\n' > requirements.txt
+printf 'venv/\n.venv/\nresults/\n__pycache__/\n*.pyc\nselenium-screenshot-*.png\n' > .gitignore
