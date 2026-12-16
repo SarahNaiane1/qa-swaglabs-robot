@@ -1,0 +1,1 @@
+printf 'venv/\n.venv/\nresults/\n__pycache__/\n*.pyc\nselenium-screenshot-*.png\n' > .gitignore
