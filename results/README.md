@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Testes automatizados - Swag Labs
 
 26 casos de teste do [Swag Labs](https://www.saucedemo.com) com Robot Framework e SeleniumLibrary: login, ordenação, carrinho, menu lateral e checkout.
@@ -26,4 +25,3 @@ O resultado fica em `results/report.html`.
 - `tests/`: casos de teste
 - `resources/`: keywords e page objects
 - `variables/`: URL, usuário e navegador
-EOF
